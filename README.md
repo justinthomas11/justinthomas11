@@ -54,6 +54,12 @@
 
 </div>
 
+**[Trustworthy Chest X-ray VLM (M.Tech Dissertation)](https://github.com/justinthomas11/mts-medical-vlm)**
+> Vision-language radiology report generation made auditable with RAG, Grad-CAM and uncertainty, scored by a composite Medical Trustworthiness Score (MTS) · Stage-wise ablation on 734 held-out patients lifts LLaVA-Med MTS from 0.182 to 0.301 · MAIRA-2 raises CheXbert micro-F1 to 0.494 and cuts hallucination from 0.848 to 0.482 · Grad-CAM Pointing Game 0.279 vs 0.076 chance on 984 NIH radiologist boxes · GPU runs on Kaggle
+> `Python` `PyTorch` `HuggingFace` `FAISS` `MedCPT` `Grad-CAM` `Kaggle`
+
+<br>
+
 **[Dynamic Price Elasticity & Demand Forecasting](https://github.com/justinthomas11/dynamic-price-elasticity-forecasting)**
 > Identified 4 demand regimes (Growth, Stable, Decline, Volatile) across 417K+ records from 1,115 stores · R²=0.82 · 20.8% MAE improvement over baseline · +9.4% revenue uplift opportunity uncovered through pricing simulations
 > `Python` `Scikit-learn` `Statsmodels` `MLflow` `FastAPI` `Docker` `Tableau`
@@ -95,6 +101,7 @@
 ## 🤝 Connect With Me
 
 <a href="https://www.linkedin.com/in/jthom2956"><b>LinkedIn</b></a> •
+<a href="https://www.kaggle.com/justinthomas2977"><b>Kaggle</b></a> •
 <a href="mailto:justinsthomas2907@gmail.com"><b>Email</b></a>
 
 <br><br>
