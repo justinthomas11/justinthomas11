@@ -1,6 +1,6 @@
-# Justin Thomas
+# Hi, I'm Justin
 
-Data scientist. I build ML systems end to end, from streaming pipelines to deployed models, and I report every result against a baseline.
+Data scientist who loves building ML systems end to end, from streaming pipelines to deployed models, and the technical rabbit holes along the way. Away from the keyboard it's football and music, which is how a football match predictor ended up on this page.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/justinthomas11/justinthomas11/output/github-snake-dark.svg" />
