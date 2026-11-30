@@ -61,20 +61,20 @@
 <br>
 
 **[Dynamic Price Elasticity & Demand Forecasting](https://github.com/justinthomas11/dynamic-price-elasticity-forecasting)**
-> Identified 4 demand regimes (Growth, Stable, Decline, Volatile) across 417K+ records from 1,115 stores · R²=0.82 · 20.8% MAE improvement over baseline · +9.4% revenue uplift opportunity uncovered through pricing simulations
-> `Python` `Scikit-learn` `Statsmodels` `MLflow` `FastAPI` `Docker` `Tableau`
-
-<br>
-
-**[Real-Time Stock Market Pipeline](https://github.com/justinthomas11/real-time-stock-market-pipeline)**
-> End-to-end streaming pipeline processing live market data · Bronze–Silver–Gold ETL architecture on AWS S3 · Streamlit dashboard tracking 10 stocks with 15-second auto-refresh
-> `Python` `Apache Kafka` `PySpark` `AWS S3` `Streamlit` `Plotly`
+> Causal, regime-dependent price elasticities on Walmart M5 (6.7M item-store-weeks, 30,490 series) · Instrumented prices remove markdown bias: Foods −1.45 vs −0.28 naive OLS · Dynamic response tracked week by week after a price change · XGBoost forecasts at 32.1% WAPE vs 39.6% naive, 80% intervals covering 82.6% · FastAPI pricing simulator with dashboard
+> `Python` `XGBoost` `Statsmodels` `FastAPI` `Vercel`
 
 <br>
 
 **[FootballIQ: Elo & LLM Match Intelligence Engine](https://github.com/justinthomas11/footballiq-match-intelligence)**
 > End-to-end RAG pipeline predicting match outcomes via a calibrated XGBoost/Elo blend · Integrates live web scraping with Claude Sonnet to generate structured pre-match analysis · Deployed via Streamlit with MLflow tracking
 > `Python` `XGBoost` `Anthropic API (Claude)` `Streamlit` `Scikit-learn` `MLflow`
+
+<br>
+
+**[Real-Time Stock Market Pipeline](https://github.com/justinthomas11/real-time-stock-market-pipeline)**
+> End-to-end streaming pipeline processing live market data · Bronze–Silver–Gold ETL architecture on AWS S3 · Streamlit dashboard tracking 10 stocks with 15-second auto-refresh
+> `Python` `Apache Kafka` `PySpark` `AWS S3` `Streamlit` `Plotly`
 
 
 ---
