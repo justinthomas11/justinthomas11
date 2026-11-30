@@ -36,11 +36,16 @@ Match outcome predictions from a calibrated XGBoost and Elo blend, with live web
 
 `Python` · `XGBoost` · `Anthropic API` · `Streamlit` · `MLflow`
 
-### [Real-time stock market pipeline](https://github.com/justinthomas11/real-time-stock-market-pipeline)
+### [Hurdle: does it beat your FD after tax?](https://github.com/justinthomas11/hurdle-invest)
 
-Streaming pipeline for live market data with a bronze, silver and gold ETL on AWS S3, and a Streamlit dashboard tracking 10 stocks on a 15-second refresh.
+A decision tool for one question: put money into this for N years, and will you end up ahead of a guaranteed fixed deposit after taxes and costs? Takes anything with a price history (stocks, ETFs, gold, crypto, or a CSV) and returns a verdict, a confidence, a range of outcomes and a maximum position size. Indian, US and cross-border tax rules are built in, including PFIC treatment for US citizens living in India.
 
-`Python` · `Apache Kafka` · `PySpark` · `AWS S3` · `Streamlit` · `Plotly`
+- Expected returns shrink noisy history toward a long-run average for each asset class
+- Confidence comes from walk-forward re-forecasts, scored on years the model never trained on
+- Calibration audit across 24 assets, including GE, Yes Bank and Suzlon: 3,642 past forecasts, 14% more accurate than the historical base rate
+- Position size is half-Kelly, capped at 10% for single stocks, 5% for crypto
+
+`Python` · `FastAPI` · `scikit-learn` · `React` · `TypeScript` · `Recharts` · `yfinance`
 
 ## Tools
 
@@ -51,7 +56,7 @@ Streaming pipeline for live market data with a bronze, silver and gold ETL on AW
 | LLMs and retrieval | Claude API · LangChain · RAG · FAISS · HuggingFace |
 | Deep learning | PyTorch · TensorFlow |
 | Data engineering | Apache Kafka · PySpark · AWS (S3, IAM, SageMaker, EC2) |
-| Serving | FastAPI · Docker |
+| Serving | FastAPI · Docker · React · TypeScript |
 | Visualisation | Tableau · Streamlit · Plotly |
 | Databases | PostgreSQL · MySQL |
 
