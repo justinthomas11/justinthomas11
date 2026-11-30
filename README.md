@@ -57,11 +57,7 @@ Streaming pipeline for live market data with a bronze, silver and gold ETL on AW
 
 ## Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg" />
-  <img alt="3D contribution calendar" src="profile-3d-contrib/profile-green.svg" />
-</picture>
+![My contribution graph as a space shooter game](space-shooter.gif)
 
 ## Contact
 

@@ -1,0 +1,25 @@
+name: space shooter
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      # renders justinthomas11's contribution grid as a space shooter gif and commits it
+      - uses: czl9707/gh-space-shooter@v2.0.5
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          output-path: space-shooter.gif
+          strategy: random
+          # default amends its last commit and force-pushes main; plain commits are safer
+          no-amend: "true"
+          commit-message: "chore: regenerate space shooter gif"
